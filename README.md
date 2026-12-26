@@ -1,9 +1,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Balika+Munde!;Computer+Science+Engineering+Student;Aspiring+Software+Developer;Java+%7C+Python+%7C+AI+%26+ML)](https://git.io/typing-svg)
+
 # Hi there! 👋 I'm Balika Munde
 
 🎓 Computer Science Engineering Student | Aspiring Software Developer
 
 ## 🚀 About Me
+
 - 💻 Interested in Software Development.
 - ☕ Learning Core Java and Advanced Java.
 - 🐍 Exploring Python and Machine Learning.
@@ -11,6 +13,7 @@
 - 📚 Always eager to learn new technologies.
 
 ## 🛠️ Technical Skills
+
 - **Programming:** Java, Python
 - **Web Development:** HTML, CSS, JavaScript
 - **Database:** SQL
@@ -28,6 +31,7 @@
 ![AI & ML](https://img.shields.io/badge/AI%20%26%20ML-8A2BE2?style=for-the-badge)
 
 ## 💡 My Projects
+
 - ❤️ Heart Failure Prediction Using Machine Learning
 - ✨ AI Skin Wellness Platform
 - 🛍️ E-Commerce Website
@@ -36,22 +40,25 @@
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mundebalika77-cmyk&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mundebalika77-cmyk&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mundebalika77-cmyk&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=mundebalika77-cmyk&layout=compact&theme=tokyonight)
+
+## 📈 Contribution Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mundebalika77-cmyk&theme=tokyo-night)
 
 ## 🎯 Goals
+
 - Improve my programming skills.
 - Build real-world projects.
 - Gain practical software development experience.
 - Contribute to meaningful projects.
 
 ## 🤝 Connect With Me
+
 - GitHub: [@mundebalika77-cmyk](https://github.com/mundebalika77-cmyk)
 
 ---
 
 ⭐ Thanks for visiting my profile!
-## 📈 Contribution Activity
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mundebalika77-cmyk&theme=tokyo-night)
