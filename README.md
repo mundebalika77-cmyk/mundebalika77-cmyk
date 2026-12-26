@@ -32,11 +32,13 @@
 
 ## 💡 My Projects
 
-- ❤️ Heart Failure Prediction Using Machine Learning
-- ✨ AI Skin Wellness Platform
-- 🛍️ E-Commerce Website
-- 💕 Dating Profile Website
-- 🏠 Home Page Website
+## 💡 My Projects
+
+- ❤️ [Heart Failure Prediction Using Machine Learning](https://github.com/mundebalika77-cmyk/Heart-Failure-Prediction)
+- ✨ [AI Skin Wellness Platform](https://github.com/mundebalika77-cmyk/AI-Skin-Disease-Detection)
+- 🛍️ [E-Commerce Website](https://github.com/mundebalika77-cmyk/E-CommerceWebsite)
+- 💕 [Dating Profile Website](https://github.com/mundebalika77-cmyk/Dating-Profile-Website)
+- 🏠 [Home Page Website](https://github.com/mundebalika77-cmyk/Home-Page)
 
 ## 📊 GitHub Statistics
 
