@@ -15,7 +15,8 @@
 - **Database:** SQL
 - **AI & Machine Learning**
 - **Tools:** Git, GitHub
-  ## 💻 Languages & Technologies
+
+## 💻 Languages & Technologies
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -31,6 +32,12 @@
 - 🛍️ E-Commerce Website
 - 💕 Dating Profile Website
 - 🏠 Home Page Website
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mundebalika77-cmyk&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mundebalika77-cmyk&layout=compact&theme=tokyonight)
 
 ## 🎯 Goals
 - Improve my programming skills.
