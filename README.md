@@ -1,3 +1,4 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Balika+Munde!;Computer+Science+Engineering+Student;Aspiring+Software+Developer;Java+%7C+Python+%7C+AI+%26+ML)](https://git.io/typing-svg)
 # Hi there! 👋 I'm Balika Munde
 
 🎓 Computer Science Engineering Student | Aspiring Software Developer
@@ -51,3 +52,6 @@
 ---
 
 ⭐ Thanks for visiting my profile!
+## 📈 Contribution Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mundebalika77-cmyk&theme=tokyo-night)
