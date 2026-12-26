@@ -46,7 +46,7 @@
 
 ## 📈 Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mundebalika77-cmyk&theme=tokyo-night)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mundebalika77-cmyk&theme=tokyo-night)
 
 ## 🎯 Goals
 
